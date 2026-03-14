@@ -1,0 +1,24 @@
+.scores-page { display:flex; flex-direction:column; padding-bottom:calc(var(--tab-h) + 16px); }
+.page-header { position:sticky; top:0; z-index:10; background:rgba(10,10,15,0.95); backdrop-filter:blur(20px); border-bottom:1px solid var(--border); padding:16px 16px 0; }
+.header-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:14px; }
+.app-title { font-family:var(--font-display); font-size:32px; letter-spacing:0.04em; line-height:1; }
+.ws-status { display:flex; align-items:center; gap:5px; font-size:11px; font-family:var(--font-mono); }
+.ws-dot { width:7px; height:7px; border-radius:50%; background:var(--text3); transition:background 0.3s; }
+.ws-dot.connected { background:var(--green); box-shadow:0 0 6px var(--green); }
+.ws-dot.connecting { background:var(--amber); }
+.ws-dot.disconnected { background:var(--red); }
+.ws-label { color:var(--text2); }
+.score-tabs { display:flex; gap:0; margin-bottom:12px; }
+.score-tab { padding:6px 18px; font-size:13px; font-weight:500; color:var(--text3); border-radius:20px; transition:all 0.2s; display:flex; align-items:center; gap:6px; }
+.score-tab.active { background:var(--green-bg); color:var(--green); }
+.league-chips { display:flex; gap:6px; overflow-x:auto; padding-bottom:12px; scrollbar-width:none; }
+.league-chips::-webkit-scrollbar { display:none; }
+.league-chip { flex-shrink:0; padding:5px 12px; border-radius:20px; font-size:12px; font-weight:500; color:var(--text2); background:var(--surface); border:1px solid var(--border); transition:all 0.15s; }
+.league-chip.active { background:var(--green-bg); border-color:rgba(0,230,118,0.3); color:var(--green); }
+.last-updated { display:flex; align-items:center; justify-content:flex-end; gap:8px; font-size:10px; color:var(--text3); font-family:var(--font-mono); padding:8px 16px 4px; }
+.refresh-btn { font-size:14px; color:var(--text2); padding:2px 6px; border-radius:6px; }
+.matches-list { padding:8px 16px; display:flex; flex-direction:column; gap:10px; }
+.empty-state { display:flex; flex-direction:column; align-items:center; padding:60px 20px; gap:8px; }
+.empty-icon { font-size:40px; opacity:0.4; }
+.empty-state p { font-size:15px; font-weight:500; color:var(--text2); }
+.empty-state span { font-size:12px; color:var(--text3); }

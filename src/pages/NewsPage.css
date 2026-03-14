@@ -1,0 +1,8 @@
+.news-page { display:flex; flex-direction:column; padding-bottom:calc(var(--tab-h) + 16px); }
+.page-title { font-family:var(--font-display); font-size:32px; letter-spacing:0.04em; line-height:1; margin-bottom:12px; }
+.search-wrap { display:flex; align-items:center; gap:10px; background:var(--surface); border:1px solid var(--border); border-radius:var(--r-md); padding:10px 14px; margin-bottom:12px; }
+.search-wrap:focus-within { border-color:var(--border2); }
+.search-input { flex:1; background:none; border:none; outline:none; font-size:14px; color:var(--text); font-family:var(--font-body); }
+.search-input::placeholder { color:var(--text3); }
+.clear-btn { font-size:18px; color:var(--text3); }
+.news-list { padding:8px 16px; display:flex; flex-direction:column; gap:10px; }
