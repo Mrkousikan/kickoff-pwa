@@ -1,6 +1,8 @@
 import { useRef, useEffect, useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import './MatchCard.css'
 export default function MatchCard({ match }) {
+  const navigate = useNavigate()
   const { fixture, home_team, away_team, goals, league_name, events } = match
   const { status } = fixture
   const isLive = ['1H','2H','ET','HT','P'].includes(status.short)
@@ -15,7 +17,7 @@ export default function MatchCard({ match }) {
   }, [goals.home, goals.away])
   const lastEvent = events?.[events.length-1]
   return (
-    <div className={'match-card'+(isLive?' is-live':'')}>
+    <div onClick={()=>navigate('/match/'+fixture.id)} style={{cursor:'pointer'}} className={'match-card'+(isLive?' is-live':'')}>
       <div className='match-league'>{league_name}</div>
       <div className='match-body'>
         <div className='team'>
@@ -47,3 +49,6 @@ export default function MatchCard({ match }) {
     </div>
   )
 }
+
+
+

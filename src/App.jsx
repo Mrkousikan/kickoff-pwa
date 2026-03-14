@@ -4,6 +4,7 @@ import ScoresPage from './pages/ScoresPage'
 import NewsPage from './pages/NewsPage'
 import StatsPage from './pages/StatsPage'
 import WallpaperPage from './pages/WallpaperPage'
+import MatchDetailPage from './pages/MatchDetail/MatchDetailPage'
 import './App.css'
 export default function App() {
   return (
@@ -15,6 +16,7 @@ export default function App() {
             <Route path='/news' element={<NewsPage />} />
             <Route path='/stats' element={<StatsPage />} />
             <Route path='/wallpaper' element={<WallpaperPage />} />
+            <Route path='/match/:id' element={<MatchDetailPage />} />
             <Route path='*' element={<Navigate to='/' replace />} />
           </Routes>
         </main>
